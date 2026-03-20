@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Urban Hearth | Dublin Artisanal Coffee</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#d3c3c0",
+              "primary-fixed": "#ffdad4",
+              "on-background": "#1f1b17",
+              "on-tertiary-fixed-variant": "#4e453d",
+              "surface": "#fff8f4",
+              "surface-variant": "#ebe1da",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#211a14",
+              "tertiary-container": "#332b24",
+              "tertiary-fixed": "#eee0d5",
+              "secondary-container": "#beead1",
+              "inverse-surface": "#352f2b",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#ae8d87",
+              "inverse-on-surface": "#f9efe8",
+              "tertiary-fixed-dim": "#d2c4b9",
+              "on-secondary-fixed": "#002114",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#5b403c",
+              "error-container": "#ffdad6",
+              "on-surface": "#1f1b17",
+              "surface-container-highest": "#ebe1da",
+              "outline": "#827472",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#504442",
+              "primary-container": "#3e2723",
+              "background": "#fff8f4",
+              "on-primary": "#ffffff",
+              "primary": "#271310",
+              "secondary-fixed": "#c1ecd4",
+              "surface-tint": "#745853",
+              "on-secondary-fixed-variant": "#274e3d",
+              "surface-container-high": "#f1e6df",
+              "on-secondary-container": "#436b58",
+              "surface-container-low": "#fcf2ea",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#a5d0b9",
+              "inverse-primary": "#e3beb8",
+              "surface-bright": "#fff8f4",
+              "on-tertiary-container": "#9e9288",
+              "surface-dim": "#e2d8d1",
+              "tertiary": "#1d1710",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#e3beb8",
+              "surface-container": "#f6ece5",
+              "on-primary-fixed": "#2b1613",
+              "secondary": "#3f6653"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Newsreader', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8f4]/70 dark:bg-[#271310]/70 backdrop-blur-xl transition-all duration-300">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-serif italic text-[#271310] dark:text-[#fff8f4]" href="#">The Urban Hearth</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#271310] dark:text-[#beead1] font-bold border-b-2 border-[#271310] dark:border-[#beead1] pb-1 hover:text-[#3f6653] dark:hover:text-[#beead1] transition-colors duration-300" href="#about">About</a>
+<a class="text-[#3e2723] dark:text-[#ebe1da] font-medium hover:text-[#3f6653] dark:hover:text-[#beead1] transition-colors duration-300" href="#menu">Menu</a>
+<a class="text-[#3e2723] dark:text-[#ebe1da] font-medium hover:text-[#3f6653] dark:hover:text-[#beead1] transition-colors duration-300" href="#location">Location</a>
+<a class="text-[#3e2723] dark:text-[#ebe1da] font-medium hover:text-[#3f6653] dark:hover:text-[#beead1] transition-colors duration-300" href="#hours">Hours</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label font-bold tracking-wide active:opacity-80 active:scale-95 transition-all">
+                Order Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Artisanal coffee cup on a warm wood table in Dublin cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlNFiw0CNKpDDKTmYtXCukeqjfk0hV_0EltNYZYDIhmNoAc63MI15HGkTcvpKjj6qhHhlAxohBPgT53yy1H6dzv1QXs1ipPfItYee9DIp9Zx3GShUNO-CCQK-Z_lWwq8bdc_oug8cu-YvuFOAOk11hyvKlWcWWl4ESLM0Z58AP9VZ96-JrwYlesLzc2jR4BQOEEI6Jc9ouV7-BQ7BtR3MehCFEY-yNdd0LkcRNebcImbK1YA_DIHF-Siq9EheRKrnT24tdTRVo00s"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="text-white text-6xl md:text-8xl font-serif italic leading-tight mb-6 tracking-tight">
+                    Dublin’s Warmest <br/>
+<span class="font-normal not-italic">Refuge.</span>
+</h1>
+<p class="text-surface-variant text-lg md:text-xl font-body mb-10 max-w-lg leading-relaxed">
+                    Crafting artisanal moments since 2014. Experience the soul of Dublin through our small-batch roasts and hand-crafted pastries.
+                </p>
+<div class="flex gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-label font-bold text-lg hover:bg-on-secondary-container transition-all" href="#menu">View Menu</a>
+<a class="bg-surface/10 backdrop-blur-md border border-surface/20 text-white px-8 py-4 rounded-lg font-label font-bold text-lg hover:bg-surface/20 transition-all" href="#location">Find Us</a>
+</div>
+</div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-24 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] overflow-hidden rounded-xl shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Barista pouring latte art in a moody Dublin interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhnEUy5Zd_D_MXQBKG8CqPiT5eRRu8SBKWEILSZttbZopUD_s1jMRhu8p3LcQHwlIBhLbihSJcdtwEv1edbeiwAgIjjbm9UyGYd07WWV7xEs6XHWBr7i1WLuD6jk6Tj3yDZx8qecRB4oDMVRTxKHzKyFmGj6h5KyEtAiCSJf2FG5XDX0YTZTT6DlNSMQL0ULIZ4yN-Th2jtABpFGzBt77-3VT-HTTExrEz-nhvJCq6mZEbKixbErj1VwyjKkH-iwyRkaNu1pwLsUw"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-secondary-container p-6 rounded-lg hidden md:flex flex-col justify-end">
+<span class="text-4xl font-serif italic text-on-secondary-container">10+</span>
+<span class="text-sm font-label text-on-secondary-container font-bold uppercase tracking-widest">Years of Craft</span>
+</div>
+</div>
+<div class="lg:col-span-7">
+<span class="text-secondary font-label font-bold uppercase tracking-[0.2em] mb-4 block">Our Story</span>
+<h2 class="text-primary text-5xl md:text-6xl font-serif mb-8 leading-tight">From a Rainy Alleyway <br/>to the Heart of Dublin.</h2>
+<div class="space-y-6 text-on-surface-variant text-lg font-body leading-relaxed">
+<p>The Urban Hearth began with a simple observation: Dublin’s rain is best enjoyed through a window, with a heavy ceramic mug in hand. Our founders spent years scouring the globe for beans that could stand up to the Irish climate—bold, complex, and comforting.</p>
+<p>Today, we serve as a community anchor. Our wood-paneled walls have witnessed countless first dates, novel chapters written, and local legends shared. We believe coffee is more than caffeine; it's a tactile ritual of connection.</p>
+</div>
+<div class="mt-12 flex gap-12 items-center">
+<div>
+<p class="text-primary font-serif italic text-3xl">Artisanal</p>
+<p class="text-sm font-label text-on-surface-variant">Roast Method</p>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div>
+<p class="text-primary font-serif italic text-3xl">Local</p>
+<p class="text-sm font-label text-on-surface-variant">Sourced Milk</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Bento Grid Style) -->
+<section class="py-24 bg-surface-container-low" id="menu">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="text-secondary font-label font-bold uppercase tracking-[0.2em] mb-4 block">Curated Selection</span>
+<h2 class="text-primary text-5xl font-serif">The Morning Rituals</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Large Feature Card -->
+<div class="md:col-span-2 bg-surface-container-highest p-10 rounded-xl flex flex-col md:flex-row gap-8 relative overflow-hidden group">
+<div class="flex-1 z-10">
+<span class="inline-block px-3 py-1 bg-secondary text-on-secondary text-xs font-label font-bold rounded mb-4">House Specialty</span>
+<h3 class="text-3xl font-serif text-primary mb-2">The Dublin Fog</h3>
+<p class="text-on-surface-variant mb-6">Earl Grey tea infused with local honey, steamed oat milk, and a hint of lavender.</p>
+<p class="text-2xl font-serif text-primary">€5.50</p>
+</div>
+<div class="flex-1 h-64 md:h-auto rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Steaming cup of milky tea on a wooden saucer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZaetqtociDOGXp4NvQU4Ibg_sks_L6rHcTe4dsFLAwkLxQdu0htyX5cM6YuPRsdWo-ckpzZLuo3i0dox_aA1EWvEHELbUdibm_V2uHNiyLiFfDtpDhAsDWAZ3gyKccpBet1zF4RqmytTnPphz8B3FpDMnhyOALq1wQIRohUvEI3IsKLHLelPcWroohNOYM1nl9Ue0Pev9AY-eLxX53-s71uDGjOzP7NquX4NDIWmmAJrjr-eqi_FiJwb_T1k56fncV1dtgM4229Y"/>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="bg-surface p-8 rounded-xl flex flex-col justify-between hover:shadow-xl transition-shadow duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-serif text-primary leading-tight">Velvet Flat <br/>White</h3>
+<span class="text-lg font-serif text-primary">€4.20</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">Double shot espresso with silky micro-foam. Smooth as silk.</p>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full w-2/3 bg-primary"></div>
+</div>
+<p class="text-[10px] font-label font-bold text-on-surface-variant mt-2 uppercase tracking-tighter">Roast Intensity: Medium</p>
+</div>
+<!-- Small Card 2 -->
+<div class="bg-surface p-8 rounded-xl flex flex-col justify-between hover:shadow-xl transition-shadow duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-serif text-primary leading-tight">Dark Cocoa <br/>Mocha</h3>
+<span class="text-lg font-serif text-primary">€4.80</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">70% dark chocolate melted into rich espresso and steamed milk.</p>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full w-full bg-primary"></div>
+</div>
+<p class="text-[10px] font-label font-bold text-on-surface-variant mt-2 uppercase tracking-tighter">Roast Intensity: Bold</p>
+</div>
+<!-- Sweet Treats Row -->
+<div class="md:col-span-3 grid grid-cols-1 md:grid-cols-4 gap-4 mt-8">
+<div class="bg-surface-container-high p-6 rounded-lg group cursor-pointer">
+<div class="aspect-square mb-4 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Freshly baked flaky croissant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIJelVa4NpKEq0spNXut3HNHisxOmjZBZb101LGoig6HHkehlS_v9IZcjAFVpZvrpdcSZj7k2pA6zWdtfYsQwUA3mQCRELpOUGCKInZdbrMcERCF7v8dywylgTv3JrkUJanv5gzguV-Xeta_eDXZ4BZIYQsKxdjtuoWnq1e1MmCnIzexGx-AhsSeIGdlKoW1mR1gj-6nVvDPTN7RxaUMp84I-arCJPZ4opmfJJFQrU0X65voK7q1O8_3CE07jLX8il2364ithKvT0"/>
+</div>
+<h4 class="font-serif text-lg text-primary">Buttery Croissant</h4>
+<p class="text-sm text-on-surface-variant">€3.50</p>
+</div>
+<div class="bg-surface-container-high p-6 rounded-lg group cursor-pointer">
+<div class="aspect-square mb-4 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Handcrafted chocolate chip cookie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOcGISOauOvm_tKCw6GaZwQGfcjhbueZfCGmql5gbHPjaOROJi0bv2dCgpaBu4Vr_QL1JkWfk2vmkmBHqpk-YxmJv6jgilXSkdKYRdlfEiMthm-OYaJ12Gj--UoyoD89p6v7nwh4VtIgNA6d5nDqNM0iKseRLm16TVaUT3pZY4cgHmAwWEi1oybGEY6VgFNBm6ycvxE4_HjhNTnDHNpjmqfl_uVfTVG6vWiRXCmw2GBEcoQzDRlyZ7Ii2O1hAOrPe40nPCz85Ovwg"/>
+</div>
+<h4 class="font-serif text-lg text-primary">Sea Salt Cookie</h4>
+<p class="text-sm text-on-surface-variant">€2.90</p>
+</div>
+<div class="bg-surface-container-high p-6 rounded-lg group cursor-pointer">
+<div class="aspect-square mb-4 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Seasonal berry tartlet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7kAOsee8K94QwfMBPxikNnCsBqlrD6TO3cNdowhYgWLUs7CRqR7FYNkAWg-YItrV8_kxMWxZoestc4GGwwgvBBsj-KJYmHkVzWg00pu7znfNDfqBIneK5aFkxv7wWSQUxAOKEcTZKfIwKNOX9WN2bEioSbsceg62RmbLTxdQkKMH4W2EdU6qAUeH1n61V6F_7aA0H3pV-aq24lFjYN6fEXvNj12H0L7XTZu9W2IO_8j5-_8_gqv9FKz-nm8xUdWASI6CxpVKob6k"/>
+</div>
+<h4 class="font-serif text-lg text-primary">Seasonal Tart</h4>
+<p class="text-sm text-on-surface-variant">€5.20</p>
+</div>
+<div class="bg-surface-container-high p-6 rounded-lg group cursor-pointer">
+<div class="aspect-square mb-4 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Rich chocolate slice cake" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjTN3urvYm67qw8kJ2V-r491ClOhA4G5EQlAsTQlo57Jf9Egc1JRXulxtzaCxsNR4gFHiDjtG1JoAW8Kw8Y1L4dYHpVvn8y4b4a2FYxUKOcEdOc6b7bKYvqsdmr5yw2oPTOKtxjTZO4EYfOl-XD8qLUju6xwu37DCxCeKOGr8sUg76dp_wpH5n-O5SZrChA3aycjoTpZPIEG8G0y7kQyNfp2bI6CJizCfxCeAg7QjJTRfLuUJO7x9PeaZ2Zw4-fKBKLemp0f5HLhw"/>
+</div>
+<h4 class="font-serif text-lg text-primary">Espresso Brownie</h4>
+<p class="text-sm text-on-surface-variant">€4.50</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Hours -->
+<section class="py-24 bg-surface" id="location">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden rounded-2xl shadow-xl">
+<!-- Info Section -->
+<div class="bg-primary p-12 lg:p-20 text-on-primary">
+<h2 class="text-4xl md:text-5xl font-serif italic mb-12">Visit the Hearth</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-secondary-container">location_on</span>
+<div>
+<h4 class="font-label font-bold uppercase text-xs tracking-widest text-secondary-container mb-2">Our Address</h4>
+<p class="text-xl font-body">14 Copper Lane,<br/>Temple Bar, Dublin 2,<br/>Ireland</p>
+</div>
+</div>
+<div class="flex gap-6" id="hours">
+<span class="material-symbols-outlined text-secondary-container">schedule</span>
+<div>
+<h4 class="font-label font-bold uppercase text-xs tracking-widest text-secondary-container mb-2">Opening Hours</h4>
+<ul class="space-y-1 font-body text-surface-variant">
+<li class="flex justify-between w-64"><span>Monday - Friday</span> <span>07:30 - 18:00</span></li>
+<li class="flex justify-between w-64"><span>Saturday</span> <span>08:30 - 19:00</span></li>
+<li class="flex justify-between w-64"><span>Sunday</span> <span>09:00 - 17:00</span></li>
+</ul>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-secondary-container">contact_support</span>
+<div>
+<h4 class="font-label font-bold uppercase text-xs tracking-widest text-secondary-container mb-2">Get in Touch</h4>
+<p class="text-xl font-body">hello@urbanhearth.ie</p>
+<p class="text-lg font-body">+353 1 234 5678</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Section -->
+<div class="h-96 lg:h-auto min-h-[400px] relative">
+<div class="absolute inset-0 bg-surface-variant flex items-center justify-center">
+<!-- Simulated Map UI -->
+<img class="w-full h-full object-cover opacity-50 grayscale contrast-125" data-alt="Abstract map of central Dublin city streets" data-location="Dublin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTanG1WuOTiDXt-qFwaZy7R7cjhxI6FahkU_Ip0OwZBGCfsPG9GDSfwj0HcP5yUyroA9OdyXfAEDnAVD-Egly2duXx-_dvegSihFic4s14zPyD7DEplWYElIdxfIN4q5bRpERHU_QIJ2O2iIzu7Fz2NpdA_i46Hbg0Ub0vKN6fXDkJikExt7852J7iUO_FMRQ9_TXDc-9u2Sl4eVbfQsa0qqojUmM_J3ymyk3x3Q8OrQWZNqDIkFfNswgdH2elF2lXjV2Qb8bZSEE"/>
+<div class="absolute z-10 p-4 bg-primary text-on-primary rounded-lg flex items-center gap-2 shadow-2xl">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label font-bold">The Urban Hearth</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#271310] dark:bg-[#1a0d0b] w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto items-center text-center md:text-left">
+<div>
+<p class="text-xl font-serif text-[#fff8f4] mb-2">The Urban Hearth</p>
+<p class="text-[#ebe1da]/80 font-serif text-sm tracking-wide">© 2024 The Urban Hearth Dublin. Artisanal Coffee &amp; Community.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-[#ebe1da]/80 font-serif text-sm tracking-wide hover:text-[#beead1] underline decoration-from-font transition-all" href="#">Instagram</a>
+<a class="text-[#ebe1da]/80 font-serif text-sm tracking-wide hover:text-[#beead1] underline decoration-from-font transition-all" href="#">Facebook</a>
+<a class="text-[#ebe1da]/80 font-serif text-sm tracking-wide hover:text-[#beead1] underline decoration-from-font transition-all" href="#">Contact Us</a>
+<a class="text-[#ebe1da]/80 font-serif text-sm tracking-wide hover:text-[#beead1] underline decoration-from-font transition-all" href="#">Privacy Policy</a>
+</div>
+<div class="flex justify-center md:justify-end">
+<button class="text-[#beead1] group flex items-center gap-2 font-serif italic" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    Back to top
+                    <span class="material-symbols-outlined transition-transform group-hover:-translate-y-1">arrow_upward</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
